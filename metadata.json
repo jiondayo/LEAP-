@@ -1,0 +1,6 @@
+{
+  "name": "LEAP Tank 英単語",
+  "description": "自分のペースでスワイプして意味ごとのタンクを満タンにする大学受験向け英単語暗記PWAアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
